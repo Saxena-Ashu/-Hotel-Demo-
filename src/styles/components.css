@@ -1,0 +1,88 @@
+/* Navbar styles */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.glass-nav-solid {
+  background: rgba(248, 245, 239, 0.92);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(158, 131, 86, 0.15);
+}
+
+/* Hero styles */
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(43, 34, 21, 0.6) 0%, rgba(15, 12, 8, 0.4) 100%);
+}
+
+/* Card styles */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 25px 40px -12px rgba(107, 86, 55, 0.25);
+}
+
+.img-zoom {
+  transition: transform 0.6s ease;
+}
+
+.group:hover .img-zoom {
+  transform: scale(1.04);
+}
+
+/* Button styles */
+.btn-primary {
+  background: #9E8356;
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background: #6B5637;
+  transform: scale(1.02);
+  box-shadow: 0 8px 18px rgba(158, 131, 86, 0.3);
+}
+
+.btn-outline {
+  border: 1.5px solid #9E8356;
+  color: #9E8356;
+  background: transparent;
+  padding: 0.7rem 2rem;
+  border-radius: 40px;
+  font-weight: 500;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background: #9E8356;
+  color: white;
+}
+
+/* Facility icons */
+.facility-icon {
+  background: rgba(158, 131, 86, 0.08);
+  transition: all 0.3s ease;
+  cursor: default;
+  padding: 1rem;
+  border-radius: 1rem;
+  text-align: center;
+}
+
+.facility-icon:hover {
+  background: #9E8356;
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(158, 131, 86, 0.2);
+}

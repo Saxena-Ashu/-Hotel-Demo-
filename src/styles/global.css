@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+  background: #F8F5EF;
+  color: #2E2E2E;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+:root {
+  --primary: #9E8356;
+  --dark-brown: #6B5637;
+  --cream: #F8F5EF;
+  --white: #FFFFFF;
+  --light-gray: #F2F2F2;
+  --text: #2E2E2E;
+}
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-body {
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+.text-primary {
+  color: #9E8356;
+}
+
+.bg-primary {
+  background: #9E8356;
+}
+
+.border-primary {
+  border-color: #9E8356;
+}
